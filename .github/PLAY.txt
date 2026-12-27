@@ -1,0 +1,43 @@
+UNTIL THE MOON LEAVES ME
+Version {version}
+
+This game has flashing lights and sudden loud sounds. If flashing light can
+make you ill, please do not play it.
+
+PLAY
+
+1. Extract the files to a folder you plan to keep.
+2. Open index.html in Chrome or Edge on a computer.
+
+That is all. The whole game is inside that one file. It never needs the
+internet. It plays best with headphones.
+
+CONTROLS
+
+W A S D            Walk
+Mouse              Look
+Shift              Hurry
+C                  Crouch
+F                  Flashlight
+E                  Use or read what is right in front of you
+Right mouse        Aim
+Left mouse         Fire
+R                  Reload
+M                  Map
+H                  A hint, if you are stuck
+Esc                Pause
+
+A gamepad works too. Every key can be changed under Settings.
+
+SAVES
+
+The game saves by itself in your browser. Moving or renaming the file, using
+a private window or changing browsers can separate you from your save. To take
+it along, pause and choose "Save to a file". The start page can open it again.
+
+IF IT RUNS SLOWLY
+
+Keep a laptop plugged in. If it has two graphics chips, the start page says how
+to switch to the strong one. Settings has a lower picture quality.
+
+Made by Voelori. Licences for the parts made by others are in LICENSES.txt.
